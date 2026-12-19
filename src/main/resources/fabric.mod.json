@@ -4,7 +4,9 @@
   "version": "${version}",
   "name": "300 Handicaps",
   "description": "Un défi Minecraft avec une grande collection de handicaps activés dès le début du monde.",
-  "authors": ["Minecraft-300-Handicaps"],
+  "authors": [
+    "Minecraft-300-Handicaps"
+  ],
   "contact": {
     "sources": "https://github.com/antoinebub/Minecraft-300-Handicaps"
   },
@@ -13,6 +15,9 @@
   "entrypoints": {
     "main": [
       "fr.handicaps.HandicapsMod"
+    ],
+    "client": [
+      "fr.handicaps.HandicapsClient"
     ]
   },
   "depends": {
