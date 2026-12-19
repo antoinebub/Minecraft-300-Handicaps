@@ -1684,210 +1684,210 @@
     "category": "Effets visuels et sensoriels",
     "name": "Très léger flou périodique",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 242,
     "category": "Effets visuels et sensoriels",
     "name": "Double image chromatique discrète",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 243,
     "category": "Effets visuels et sensoriels",
     "name": "Saturation des couleurs réduite",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 244,
     "category": "Effets visuels et sensoriels",
     "name": "Teinte froide temporaire",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 245,
     "category": "Effets visuels et sensoriels",
     "name": "Teinte chaude temporaire",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 246,
     "category": "Effets visuels et sensoriels",
     "name": "Vignettage léger",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 247,
     "category": "Effets visuels et sensoriels",
     "name": "Variation douce de luminosité",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 248,
     "category": "Effets visuels et sensoriels",
     "name": "Micro-secousse lors des impacts",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 249,
     "category": "Effets visuels et sensoriels",
     "name": "Léger effet de lentille",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 250,
     "category": "Effets visuels et sensoriels",
     "name": "Contours légèrement dédoublés",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 251,
     "category": "Effets visuels et sensoriels",
     "name": "Pulsation visuelle discrète",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 252,
     "category": "Effets visuels et sensoriels",
     "name": "Contraste légèrement réduit",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 253,
     "category": "Effets visuels et sensoriels",
     "name": "Contraste légèrement augmenté",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 254,
     "category": "Effets visuels et sensoriels",
     "name": "Teinte sépia intermittente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 255,
     "category": "Effets visuels et sensoriels",
     "name": "Teinte bleutée intermittente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 256,
     "category": "Effets visuels et sensoriels",
     "name": "Teinte verdâtre intermittente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 257,
     "category": "Effets visuels et sensoriels",
     "name": "Lueur périphérique discrète",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 258,
     "category": "Effets visuels et sensoriels",
     "name": "Flou bref après sprint",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 259,
     "category": "Effets visuels et sensoriels",
     "name": "Flou bref après chute",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 260,
     "category": "Effets visuels et sensoriels",
     "name": "Flou bref après une chute",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 261,
     "category": "Effets visuels et sensoriels",
     "name": "Décalage chromatique discret",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 262,
     "category": "Effets visuels et sensoriels",
     "name": "Variation de netteté périodique",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 263,
     "category": "Effets visuels et sensoriels",
     "name": "Assombrissement doux sous terre",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 264,
     "category": "Effets visuels et sensoriels",
     "name": "Éclaircissement doux en extérieur",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 265,
     "category": "Effets visuels et sensoriels",
     "name": "Lueur légère pendant la pluie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 266,
     "category": "Effets visuels et sensoriels",
     "name": "Effet de fatigue visuelle discret",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 267,
     "category": "Effets visuels et sensoriels",
     "name": "Ondulation visuelle très légère",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 268,
     "category": "Effets visuels et sensoriels",
     "name": "Variation de saturation lente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 269,
     "category": "Effets visuels et sensoriels",
     "name": "Halo discret autour des sources lumineuses",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 270,
     "category": "Effets visuels et sensoriels",
     "name": "Transition de couleur progressive",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 271,
