@@ -69,10 +69,12 @@ public final class HandicapsConfig {
     }
 
     public static synchronized String status() {
-        long implemented = HandicapCatalog.all().stream().filter(HandicapCatalog.Entry::implemented).count();
+        long mapped = HandicapCatalog.all().stream().filter(HandicapCatalog.Entry::implemented).count();
         return "§6[300 Handicaps] §fDéfi : " + (enabled ? "§aactivé" : "§7désactivé")
             + " §f| Cochés : " + activeIds.size() + "/300"
-            + " §f| Effets réellement implémentés : " + implemented + "/300"
+            + " §f| Entrées reliées à 9 règles génériques : " + mapped + "/300"
+            + " §f| Comportements uniques : en cours"
+            + " §f| Effets visuels : 0/30"
             + " §7| Configuration : config/handicaps300.json";
     }
 
