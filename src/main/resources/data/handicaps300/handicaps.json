@@ -181,182 +181,182 @@
   },
   {
     "id": 31,
-    "category": "Combat",
-    "name": "Cadence d'attaque réduite",
+    "category": "Exploration et planification",
+    "name": "Exploration de nuit plus exigeante",
     "active": true
   },
   {
     "id": 32,
-    "category": "Combat",
-    "name": "Récupération entre coups plus longue",
+    "category": "Exploration et planification",
+    "name": "Repérage des points de retour plus difficile",
     "active": true
   },
   {
     "id": 33,
-    "category": "Combat",
-    "name": "Portée de frappe légèrement réduite",
+    "category": "Exploration et planification",
+    "name": "Navigation sans carte pénalisée",
     "active": true
   },
   {
     "id": 34,
-    "category": "Combat",
-    "name": "Dégâts de mêlée diminués",
+    "category": "Exploration et planification",
+    "name": "Orientation dans les grottes plus difficile",
     "active": true
   },
   {
     "id": 35,
-    "category": "Combat",
-    "name": "Recul infligé réduit",
+    "category": "Exploration et planification",
+    "name": "Déplacements dans les ravins ralentis",
     "active": true
   },
   {
     "id": 36,
-    "category": "Combat",
-    "name": "Précision à distance perturbée",
+    "category": "Exploration et planification",
+    "name": "Traversée des rivières plus lente",
     "active": true
   },
   {
     "id": 37,
-    "category": "Combat",
-    "name": "Actions à distance ralenties",
+    "category": "Exploration et planification",
+    "name": "Traversée des marais plus difficile",
     "active": true
   },
   {
     "id": 38,
-    "category": "Combat",
-    "name": "Préparation avant affrontement ralentie",
+    "category": "Exploration et planification",
+    "name": "Exploration des ruines plus lente",
     "active": true
   },
   {
     "id": 39,
-    "category": "Combat",
-    "name": "Bouclier moins réactif",
+    "category": "Exploration et planification",
+    "name": "Exploration des temples plus exigeante",
     "active": true
   },
   {
     "id": 40,
-    "category": "Combat",
-    "name": "Blocage moins long",
+    "category": "Exploration et planification",
+    "name": "Repérage des ressources plus difficile",
     "active": true
   },
   {
     "id": 41,
-    "category": "Combat",
-    "name": "Dégâts reçus légèrement augmentés",
+    "category": "Exploration et planification",
+    "name": "Préparation des expéditions plus longue",
     "active": true
   },
   {
     "id": 42,
-    "category": "Combat",
-    "name": "Combat sous l'eau pénalisé",
+    "category": "Exploration et planification",
+    "name": "Retour à la base plus lent",
     "active": true
   },
   {
     "id": 43,
-    "category": "Combat",
-    "name": "Attaques en saut moins efficaces",
+    "category": "Exploration et planification",
+    "name": "Gestion des torches plus exigeante",
     "active": true
   },
   {
     "id": 44,
-    "category": "Combat",
-    "name": "Attaques en sprint moins efficaces",
+    "category": "Exploration et planification",
+    "name": "Repérage des passages secrets plus difficile",
     "active": true
   },
   {
     "id": 45,
-    "category": "Combat",
-    "name": "Ciblage des créatures plus exigeant",
+    "category": "Exploration et planification",
+    "name": "Exploration des montagnes plus lente",
     "active": true
   },
   {
     "id": 46,
-    "category": "Combat",
-    "name": "Temps de récupération après dégâts accru",
+    "category": "Exploration et planification",
+    "name": "Exploration des océans plus exigeante",
     "active": true
   },
   {
     "id": 47,
-    "category": "Combat",
-    "name": "Difficulté contre plusieurs adversaires",
+    "category": "Exploration et planification",
+    "name": "Navigation en bateau moins précise",
     "active": true
   },
   {
     "id": 48,
-    "category": "Combat",
-    "name": "Difficulté lors des combats nocturnes",
+    "category": "Exploration et planification",
+    "name": "Déplacements dans le Nether plus lents",
     "active": true
   },
   {
     "id": 49,
-    "category": "Combat",
-    "name": "Dégâts réduits sans élan",
+    "category": "Exploration et planification",
+    "name": "Repérage des portails plus difficile",
     "active": true
   },
   {
     "id": 50,
-    "category": "Combat",
-    "name": "Attaques répétées moins efficaces",
+    "category": "Exploration et planification",
+    "name": "Exploration de l'End plus lente",
     "active": true
   },
   {
     "id": 51,
-    "category": "Combat",
-    "name": "Changement d'équipement ralenti",
+    "category": "Exploration et planification",
+    "name": "Gestion des provisions plus exigeante",
     "active": true
   },
   {
     "id": 52,
-    "category": "Combat",
-    "name": "Utilisation du bouclier plus lente",
+    "category": "Exploration et planification",
+    "name": "Planification des trajets plus difficile",
     "active": true
   },
   {
     "id": 53,
-    "category": "Combat",
-    "name": "Visée moins stable en mouvement",
+    "category": "Exploration et planification",
+    "name": "Repérage des abris plus lent",
     "active": true
   },
   {
     "id": 54,
-    "category": "Combat",
-    "name": "Projectiles moins rapides",
+    "category": "Exploration et planification",
+    "name": "Exploration sous la pluie pénalisée",
     "active": true
   },
   {
     "id": 55,
-    "category": "Combat",
-    "name": "Attaques depuis l'eau affaiblies",
+    "category": "Exploration et planification",
+    "name": "Exploration pendant les orages pénalisée",
     "active": true
   },
   {
     "id": 56,
-    "category": "Combat",
-    "name": "Combats dans les grottes pénalisés",
+    "category": "Exploration et planification",
+    "name": "Traversée des forêts plus lente",
     "active": true
   },
   {
     "id": 57,
-    "category": "Combat",
-    "name": "Dégâts réduits sous la pluie",
+    "category": "Exploration et planification",
+    "name": "Exploration des déserts plus exigeante",
     "active": true
   },
   {
     "id": 58,
-    "category": "Combat",
-    "name": "Dégâts réduits en plein soleil",
+    "category": "Exploration et planification",
+    "name": "Repérage des villages plus difficile",
     "active": true
   },
   {
     "id": 59,
-    "category": "Combat",
-    "name": "Protection de l'armure légèrement réduite",
+    "category": "Exploration et planification",
+    "name": "Planification des constructions plus longue",
     "active": true
   },
   {
     "id": 60,
-    "category": "Combat",
-    "name": "Récupération après combat ralentie",
+    "category": "Exploration et planification",
+    "name": "Organisation des expéditions plus exigeante",
     "active": true
   },
   {
