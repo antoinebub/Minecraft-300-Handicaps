@@ -22,6 +22,7 @@ public final class HandicapsMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        HandicapsConfig.load();
         LOGGER.info("300 Handicaps chargé : {} entrées dans le catalogue.", HandicapCatalog.all().size());
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
@@ -29,26 +30,60 @@ public final class HandicapsMod implements ModInitializer {
                 .executes(context -> showPage(context.getSource(), 1))
                 .then(Commands.argument("page", IntegerArgumentType.integer(1, 20))
                     .executes(context -> showPage(context.getSource(), IntegerArgumentType.getInteger(context, "page"))))
-                .then(Commands.literal("status")
-                    .executes(context -> {
-                        context.getSource().sendSuccess(
-                            () -> Component.literal("§6[300 Handicaps] §fCatalogue : " + HandicapCatalog.all().size()
-                                + " entrées. §eEffets de base : ralentissement léger, minage ralenti et faim accrue."),
-                            false
-                        );
+                .then(Commands.literal("status").executes(context -> {
+                    context.getSource().sendSuccess(() -> Component.literal(HandicapsConfig.status()), false);
+                    return 1;
+                }))
+                .then(Commands.literal("on").executes(context -> {
+                    HandicapsConfig.setEnabled(true);
+                    context.getSource().sendSuccess(() -> Component.literal("§aDéfi activé. Les handicaps implémentés sont appliqués."), true);
+                    return 1;
+                }))
+                .then(Commands.literal("off").executes(context -> {
+                    HandicapsConfig.setEnabled(false);
+                    context.getSource().sendSuccess(() -> Component.literal("§eDéfi désactivé."), true);
+                    return 1;
+                }))
+                .then(Commands.literal("reset").executes(context -> {
+                    HandicapsConfig.reset();
+                    context.getSource().sendSuccess(() -> Component.literal("§aRéglages réinitialisés : tous les handicaps du catalogue sont cochés."), true);
+                    return 1;
+                }))
+                .then(Commands.literal("enable")
+                    .then(Commands.argument("id", IntegerArgumentType.integer(1, 300)).executes(context -> {
+                        int id = IntegerArgumentType.getInteger(context, "id");
+                        HandicapsConfig.setHandicap(id, true);
+                        context.getSource().sendSuccess(() -> Component.literal("§aHandicap " + id + " activé."), false);
                         return 1;
-                    }))
+                    })))
+                .then(Commands.literal("disable")
+                    .then(Commands.argument("id", IntegerArgumentType.integer(1, 300)).executes(context -> {
+                        int id = IntegerArgumentType.getInteger(context, "id");
+                        HandicapsConfig.setHandicap(id, false);
+                        context.getSource().sendSuccess(() -> Component.literal("§eHandicap " + id + " désactivé."), false);
+                        return 1;
+                    })))
+                .then(Commands.literal("reload").executes(context -> {
+                    HandicapsConfig.load();
+                    context.getSource().sendSuccess(() -> Component.literal("§aConfiguration rechargée depuis le disque."), false);
+                    return 1;
+                }))
             )
         );
 
-        // Effets de départ renouvelés : pénalisants mais les commandes et déplacements restent utilisables.
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             tickCounter++;
-            if (tickCounter % 20L != 0L) return;
+            if (tickCounter % 20L != 0L || !HandicapsConfig.isEnabled()) return;
             for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-                player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0, true, false));
-                player.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 40, 0, true, false));
-                player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 40, 0, true, false));
+                if (HandicapsConfig.isHandicapActive(1)) {
+                    player.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 40, 0, true, false));
+                }
+                if (HandicapsConfig.isHandicapActive(91)) {
+                    player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 40, 0, true, false));
+                }
+                if (HandicapsConfig.isHandicapActive(93)) {
+                    player.addEffect(new MobEffectInstance(MobEffects.MINING_FATIGUE, 40, 0, true, false));
+                }
             }
         });
     }
@@ -63,10 +98,11 @@ public final class HandicapsMod implements ModInitializer {
         int end = Math.min(start + PAGE_SIZE, entries.size());
         for (int i = start; i < end; i++) {
             HandicapCatalog.Entry entry = entries.get(i);
-            source.sendSuccess(() -> Component.literal("§e" + entry.id() + ". §b[" + entry.category() + "] §f" + entry.name()), false);
+            String state = HandicapsConfig.isHandicapActive(entry.id()) ? "§a[ON]" : "§7[OFF]";
+            source.sendSuccess(() -> Component.literal(state + " §e" + entry.id() + ". §b[" + entry.category() + "] §f" + entry.name()), false);
         }
-        source.sendSuccess(() -> Component.literal("§7Tape /handicaps " + Math.min(safePage + 1, totalPages)
-            + " pour la page suivante. /handicaps status pour l'état du défi."), false);
+        source.sendSuccess(() -> Component.literal("§7/handicaps " + Math.min(safePage + 1, totalPages)
+            + " | /handicaps status | /handicaps on | /handicaps off"), false);
         return end - start;
     }
 }
