@@ -12,9 +12,11 @@ Mod Fabric pour **Minecraft Java 26.4.1**.
 
 ## État honnête de l'implémentation
 
-Les identifiants **1–240 et 271–300** sont raccordés au moteur serveur. Ils activent des pénalités regroupées par famille : ralentissement pour les déplacements/exploration/environnement, fatigue minière pour inventaire/minage/construction, faim pour survie/règles spéciales et faiblesse pour les interactions. Les effets sont renouvelés périodiquement et restent configurables individuellement.
+Les identifiants **1–240 et 271–300** sont raccordés au moteur serveur. Ils activent des pénalités regroupées en 9 familles : ralentissement pour les déplacements/exploration/environnement, fatigue minière pour inventaire/minage/construction, faim pour survie/règles spéciales et faiblesse pour les interactions. Les effets sont renouvelés périodiquement et restent configurables individuellement.
 
-Important : cela ne signifie pas que ces 270 entrées possèdent déjà chacune un comportement unique. Plusieurs handicaps d'une même catégorie partagent actuellement une règle commune. Les **30 effets visuels (241–270)** ne sont pas encore codés : ils nécessitent une partie cliente et un système de rendu. Les comportements contextuels détaillés (bateau, inventaire, four, biomes, etc.) restent à affiner pour correspondre précisément à chaque intitulé.
+Les **30 handicaps visuels (241–270)** sont maintenant raccordés à un rendu côté client : voiles de couleur discrets, pulsations légères, vignettage périphérique et bandes chromatiques. Les effets restent volontairement faibles pour ne pas masquer le centre de l'écran.
+
+Important : les 270 entrées serveur ne possèdent pas encore chacune un comportement unique ; plusieurs partagent une règle de famille. Les effets visuels sont des approximations par superposition, pas un vrai flou optique ni un post-traitement de shader. Les comportements contextuels détaillés (bateau, inventaire, four, biomes, etc.) restent à affiner pour correspondre précisément à chaque intitulé.
 
 Le défi doit rester jouable : pas de commandes inversées, d'écran retourné, de perte définitive d'objets ni de blocage permanent des actions essentielles.
 
