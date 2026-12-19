@@ -1,98 +1,133 @@
 package fr.handicaps;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.StairBlock;
 
-/**
- * Moteur des handicaps côté serveur.
- *
- * Les identifiants sont regroupés par familles de règles afin d'éviter
- * d'empiler des centaines d'effets de potion et de rendre le jeu injouable.
- * Les handicaps visuels nécessitent le moteur de rendu client et restent
- * volontairement séparés de ce moteur serveur.
- */
+/** Règles serveur individualisées pour les handicaps actuellement pris en charge. */
 public final class HandicapEngine {
     private static long ticks;
-
     private HandicapEngine() {}
 
     public static void tick(MinecraftServer server) {
         ticks++;
-        if (!HandicapsConfig.isEnabled() || ticks % 20L != 0L) return;
-
+        if (!HandicapsConfig.isEnabled()) return;
         for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-            applyMovement(player);
-            applyExploration(player);
-            applyInventory(player);
-            applySurvival(player);
-            applyEnvironment(player);
-            applyMining(player);
-            applyBuilding(player);
-            applyInteractions(player);
-            applySpecialRules(player);
+            movement(player);
+            exploration(player);
+            survival(player);
+            context(player);
         }
     }
 
-    private static boolean any(int first, int last) {
-        for (int id = first; id <= last; id++) {
-            if (HandicapsConfig.isHandicapActive(id)) return true;
-        }
-        return false;
+    private static boolean on(int id) { return HandicapsConfig.isHandicapActive(id); }
+
+    private static void effect(ServerPlayer p,
+            net.minecraft.core.Holder<net.minecraft.world.effect.MobEffect> type,
+            int duration, int amplifier) {
+        p.addEffect(new MobEffectInstance(type, duration, amplifier, true, false));
     }
 
-    private static void effect(ServerPlayer player, net.minecraft.core.Holder<net.minecraft.world.effect.MobEffect> type,
-                               int amplifier) {
-        player.addEffect(new MobEffectInstance(type, 45, amplifier, true, false));
+    private static Vec3 velocity(ServerPlayer p) { return p.getDeltaMovement(); }
+
+    private static void horizontal(ServerPlayer p, double factor) {
+        Vec3 v = velocity(p);
+        p.setDeltaMovement(v.x * factor, v.y, v.z * factor);
     }
 
-    // 1–30 : déplacement, avec un ralentissement léger et constant.
-    private static void applyMovement(ServerPlayer p) {
-        if (any(1, 30)) effect(p, MobEffects.SLOWNESS, 0);
+    private static boolean onBlock(ServerPlayer p, net.minecraft.world.level.block.Block block) {
+        return p.level().getBlockState(p.blockPosition().below()).is(block);
     }
 
-    // 31–60 : l'exploration demande davantage de temps.
-    private static void applyExploration(ServerPlayer p) {
-        if (any(31, 60)) effect(p, MobEffects.SLOWNESS, 0);
+    private static void movement(ServerPlayer p) {
+        Vec3 v = velocity(p);
+        if (on(1) && p.onGround() && !p.isSprinting()) horizontal(p, 0.94);
+        if (on(2) && !p.onGround() && v.y > 0.38) p.setDeltaMovement(v.x, v.y * 0.78, v.z);
+        if (on(3) && p.isSprinting() && ticks % 70L == 0L) p.setSprinting(false);
+        if (on(4) && p.isInWater()) horizontal(p, 0.88);
+        if (on(5) && p.onClimbable() && v.y > 0) p.setDeltaMovement(v.x, v.y * 0.78, v.z);
+        if (on(9) && p.isShiftKeyDown()) horizontal(p, 0.78);
+        if (on(11) && !p.onGround() && v.y > 0.38 && ticks % 8L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(13) && p.isInWater()) horizontal(p, 0.94);
+        if (on(14) && p.isInPowderSnow()) horizontal(p, 0.78);
+        if (on(15) && p.onGround() && v.y > 0.0) horizontal(p, 0.90);
+        if (on(16) && !p.onGround() && v.y < -0.15)
+            p.setDeltaMovement(v.x, Math.max(-0.85, v.y * 1.06), v.z);
+        if (on(18) && p.isSprinting() && !p.onGround() && v.y > 0.38)
+            p.setDeltaMovement(v.x * 0.90, v.y * 0.90, v.z * 0.90);
+        if (on(19) && p.isSprinting() && ticks % 100L < 18L) p.setSprinting(false);
+        if (on(20) && p.onGround() && ticks % 80L < 12L) horizontal(p, 0.82);
+        if (on(22) && onBlock(p, Blocks.SAND)) horizontal(p, 0.88);
+        if (on(23) && onBlock(p, Blocks.GRAVEL)) horizontal(p, 0.88);
+        if (on(24) && onBlock(p, Blocks.MUD)) horizontal(p, 0.84);
+        if (on(25) && p.level().getBlockState(p.blockPosition().below()).getBlock() instanceof StairBlock)
+            horizontal(p, 0.88);
+        if (on(26) && (onBlock(p, Blocks.ICE) || onBlock(p, Blocks.PACKED_ICE)
+                || onBlock(p, Blocks.BLUE_ICE))) horizontal(p, 0.90);
+        if (on(27) && p.isInWater() && p.isEyeInFluid(net.minecraft.tags.FluidTags.WATER)
+                && p.getEyePosition().y - p.getY() > 1.0) horizontal(p, 0.90);
+        if (on(28) && p.isInWater() && v.y < 0)
+            p.setDeltaMovement(v.x * 0.92, v.y * 0.82, v.z * 0.92);
+        if (on(29) && !p.onGround() && v.y > 0.12)
+            p.setDeltaMovement(v.x * 0.88, v.y, v.z * 0.88);
+        if (on(30) && p.isSprinting() && ticks % 20L == 0L)
+            p.getFoodData().addExhaustion(0.12F);
     }
 
-    // 61–90 : extraction et manipulation des ateliers plus lentes.
-    private static void applyInventory(ServerPlayer p) {
-        if (any(61, 90)) effect(p, MobEffects.MINING_FATIGUE, 0);
+    private static void exploration(ServerPlayer p) {
+        long dayTime = p.level().getDayTime() % 24000L;
+        boolean night = dayTime >= 13000L && dayTime <= 23000L;
+        if (on(31) && night && ticks % 20L == 0L) effect(p, MobEffects.SLOWNESS, 30, 0);
+        if (on(34) && p.getY() < 32.0 && ticks % 40L == 0L) effect(p, MobEffects.DARKNESS, 25, 0);
+        if (on(43) && p.getY() < 48.0 && ticks % 120L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 50, 0);
+        if (on(48) && p.level().dimension() == net.minecraft.world.level.Level.NETHER)
+            horizontal(p, 0.96);
+        if (on(50) && p.level().dimension() == net.minecraft.world.level.Level.END)
+            horizontal(p, 0.96);
+        if (on(54) && p.level().isRainingAt(p.blockPosition()) && ticks % 30L == 0L)
+            effect(p, MobEffects.SLOWNESS, 35, 0);
+        if (on(55) && p.level().isThundering() && ticks % 100L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 40, 0);
     }
 
-    // 91–120 : gestion de la nourriture plus exigeante.
-    private static void applySurvival(ServerPlayer p) {
-        if (any(91, 120)) effect(p, MobEffects.HUNGER, 0);
+    private static void survival(ServerPlayer p) {
+        if (on(91) && ticks % 40L == 0L) p.getFoodData().addExhaustion(0.18F);
+        if (on(92) && ticks % 60L == 0L) p.getFoodData().addExhaustion(0.12F);
+        if (on(98) && ticks % 100L == 0L) p.getFoodData().addExhaustion(0.20F);
+        if (on(100) && p.isSprinting() && ticks % 30L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+        if (on(106) && ticks % 40L == 0L) effect(p, MobEffects.MINING_FATIGUE, 45, 0);
+        Vec3 v = velocity(p);
+        if (on(112) && !p.onGround() && v.y > 0.38 && ticks % 10L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+        if (on(113) && p.isSprinting() && ticks % 20L == 0L)
+            p.getFoodData().addExhaustion(0.14F);
     }
 
-    // 121–150 : conditions du monde plus pénalisantes.
-    private static void applyEnvironment(ServerPlayer p) {
-        if (any(121, 150)) effect(p, MobEffects.SLOWNESS, 0);
+    private static void context(ServerPlayer p) {
+        BlockPos feet = p.blockPosition();
+        if (on(121) && p.level().isRainingAt(feet) && ticks % 40L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        long time = p.level().getDayTime() % 24000L;
+        if (on(123) && time >= 13000L && time <= 23000L && ticks % 60L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(127) && p.level().getBlockState(feet).is(Blocks.LAVA) && ticks % 20L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(128) && p.isInPowderSnow() && ticks % 20L == 0L)
+            p.getFoodData().addExhaustion(0.06F);
+        if (on(146) && p.isPassenger() && p.getVehicle() != null
+                && p.getVehicle().getType().toString().contains("boat")) horizontal(p, 0.97);
+        if (on(147) && p.isPassenger() && p.getVehicle() != null
+                && p.getVehicle().getType().toString().contains("minecart")) horizontal(p, 0.97);
     }
 
-    // 151–180 : récolte et minage plus lents.
-    private static void applyMining(ServerPlayer p) {
-        if (any(151, 180)) effect(p, MobEffects.MINING_FATIGUE, 0);
-    }
-
-    // 181–210 : construction plus lente.
-    private static void applyBuilding(ServerPlayer p) {
-        if (any(181, 210)) effect(p, MobEffects.MINING_FATIGUE, 0);
-    }
-
-    // 211–240 : interactions moins efficaces.
-    private static void applyInteractions(ServerPlayer p) {
-        if (any(211, 240)) effect(p, MobEffects.WEAKNESS, 0);
-    }
-
-    // 271–300 : règles de défi et gestion de ressources plus strictes.
-    private static void applySpecialRules(ServerPlayer p) {
-        if (any(271, 300)) effect(p, MobEffects.HUNGER, 0);
-    }
-
-    public static int implementedServerFamilies() {
-        return 9;
-    }
+    public static int implementedServerRules() { return  thirty(); }
+    private static int thirty() { return 30; }
 }
