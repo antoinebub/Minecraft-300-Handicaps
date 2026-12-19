@@ -55,7 +55,7 @@ public final class HandicapEngine {
         if (on(11) && !p.onGround() && v.y > 0.38 && ticks % 8L == 0L)
             p.getFoodData().addExhaustion(0.08F);
         if (on(13) && p.isInWater()) horizontal(p, 0.94);
-        if (on(14) && p.isInPowderSnow()) horizontal(p, 0.78);
+        if (on(14) && (p.level().getBlockState(p.blockPosition()).is(Blocks.POWDER_SNOW) || p.level().getBlockState(p.blockPosition().below()).is(Blocks.POWDER_SNOW))) horizontal(p, 0.78);
         if (on(15) && p.onGround() && v.y > 0.0) horizontal(p, 0.90);
         if (on(16) && !p.onGround() && v.y < -0.15)
             p.setDeltaMovement(v.x, Math.max(-0.85, v.y * 1.06), v.z);
@@ -81,7 +81,7 @@ public final class HandicapEngine {
     }
 
     private static void exploration(ServerPlayer p) {
-        long dayTime = p.level().getDayTime() % 24000L;
+        long dayTime = p.level().getLevelData().getDayTime() % 24000L;
         boolean night = dayTime >= 13000L && dayTime <= 23000L;
         if (on(31) && night && ticks % 20L == 0L) effect(p, MobEffects.SLOWNESS, 30, 0);
         if (on(34) && p.getY() < 32.0 && ticks % 40L == 0L) effect(p, MobEffects.DARKNESS, 25, 0);
@@ -115,12 +115,12 @@ public final class HandicapEngine {
         BlockPos feet = p.blockPosition();
         if (on(121) && p.level().isRainingAt(feet) && ticks % 40L == 0L)
             p.getFoodData().addExhaustion(0.08F);
-        long time = p.level().getDayTime() % 24000L;
+        long time = p.level().getLevelData().getDayTime() % 24000L;
         if (on(123) && time >= 13000L && time <= 23000L && ticks % 60L == 0L)
             p.getFoodData().addExhaustion(0.08F);
         if (on(127) && p.level().getBlockState(feet).is(Blocks.LAVA) && ticks % 20L == 0L)
             effect(p, MobEffects.SLOWNESS, 25, 0);
-        if (on(128) && p.isInPowderSnow() && ticks % 20L == 0L)
+        if (on(128) && (p.level().getBlockState(p.blockPosition()).is(Blocks.POWDER_SNOW) || p.level().getBlockState(p.blockPosition().below()).is(Blocks.POWDER_SNOW)) && ticks % 20L == 0L)
             p.getFoodData().addExhaustion(0.06F);
         if (on(146) && p.isPassenger() && p.getVehicle() != null
                 && p.getVehicle().getType().toString().contains("boat")) horizontal(p, 0.97);
