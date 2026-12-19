@@ -218,13 +218,13 @@
   {
     "id": 37,
     "category": "Combat",
-    "name": "Tir à l'arc plus lent",
+    "name": "Actions à distance ralenties",
     "active": true
   },
   {
     "id": 38,
     "category": "Combat",
-    "name": "Chargement d'arbalète ralenti",
+    "name": "Préparation avant affrontement ralentie",
     "active": true
   },
   {
@@ -302,7 +302,7 @@
   {
     "id": 51,
     "category": "Combat",
-    "name": "Changement d'arme ralenti",
+    "name": "Changement d'équipement ralenti",
     "active": true
   },
   {
