@@ -44,11 +44,11 @@ public final class HandicapsMod implements ModInitializer {
         // Effets de départ renouvelés : pénalisants mais les commandes et déplacements restent utilisables.
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             tickCounter++;
-            if (tickCounter % 200L != 0L) return;
+            if (tickCounter % 20L != 0L) return;
             for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-                player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 240, 0, true, false));
-                player.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 240, 0, true, false));
-                player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 240, 0, true, false));
+                player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0, true, false));
+                player.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 40, 0, true, false));
+                player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 40, 0, true, false));
             }
         });
     }
