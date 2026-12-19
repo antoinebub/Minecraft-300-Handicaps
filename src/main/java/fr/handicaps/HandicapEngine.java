@@ -6,6 +6,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.StairBlock;
 
@@ -81,8 +82,7 @@ public final class HandicapEngine {
     }
 
     private static void exploration(ServerPlayer p) {
-        long dayTime = p.level().getLevelData().getDayTime() % 24000L;
-        boolean night = dayTime >= 13000L && dayTime <= 23000L;
+        boolean night = p.level().getBrightness(LightLayer.SKY, p.blockPosition()) <= 7;
         if (on(31) && night && ticks % 20L == 0L) effect(p, MobEffects.SLOWNESS, 30, 0);
         if (on(34) && p.getY() < 32.0 && ticks % 40L == 0L) effect(p, MobEffects.DARKNESS, 25, 0);
         if (on(43) && p.getY() < 48.0 && ticks % 120L == 0L)
@@ -115,8 +115,8 @@ public final class HandicapEngine {
         BlockPos feet = p.blockPosition();
         if (on(121) && p.level().isRainingAt(feet) && ticks % 40L == 0L)
             p.getFoodData().addExhaustion(0.08F);
-        long time = p.level().getLevelData().getDayTime() % 24000L;
-        if (on(123) && time >= 13000L && time <= 23000L && ticks % 60L == 0L)
+        boolean night = p.level().getBrightness(LightLayer.SKY, feet) <= 7;
+        if (on(123) && night && ticks % 60L == 0L)
             p.getFoodData().addExhaustion(0.08F);
         if (on(127) && p.level().getBlockState(feet).is(Blocks.LAVA) && ticks % 20L == 0L)
             effect(p, MobEffects.SLOWNESS, 25, 0);
@@ -128,6 +128,5 @@ public final class HandicapEngine {
                 && p.getVehicle().getType().toString().contains("minecart")) horizontal(p, 0.97);
     }
 
-    public static int implementedServerRules() { return  thirty(); }
-    private static int thirty() { return 30; }
+    public static int implementedServerRules() { return 43; }
 }
