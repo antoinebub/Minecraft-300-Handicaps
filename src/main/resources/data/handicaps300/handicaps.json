@@ -39,21 +39,21 @@
     "category": "Déplacements",
     "name": "Accélération progressive",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 7,
     "category": "Déplacements",
     "name": "Freinage moins efficace",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 8,
     "category": "Déplacements",
     "name": "Virages plus lents",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 9,
@@ -67,7 +67,7 @@
     "category": "Déplacements",
     "name": "Marche arrière ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 11,
@@ -81,7 +81,7 @@
     "category": "Déplacements",
     "name": "Glissade limitée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 13,
@@ -116,7 +116,7 @@
     "category": "Déplacements",
     "name": "Élan plus difficile à conserver",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 18,
@@ -144,7 +144,7 @@
     "category": "Déplacements",
     "name": "Contrôle aérien réduit",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 22,
@@ -221,14 +221,14 @@
     "category": "Exploration et planification",
     "name": "Repérage des points de retour plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 33,
     "category": "Exploration et planification",
     "name": "Navigation sans carte pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 34,
@@ -242,56 +242,56 @@
     "category": "Exploration et planification",
     "name": "Déplacements dans les ravins ralentis",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 36,
     "category": "Exploration et planification",
     "name": "Traversée des rivières plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 37,
     "category": "Exploration et planification",
     "name": "Traversée des marais plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 38,
     "category": "Exploration et planification",
     "name": "Exploration des ruines plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 39,
     "category": "Exploration et planification",
     "name": "Exploration des temples plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 40,
     "category": "Exploration et planification",
     "name": "Repérage des ressources plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 41,
     "category": "Exploration et planification",
     "name": "Préparation des expéditions plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 42,
     "category": "Exploration et planification",
     "name": "Retour à la base plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 43,
@@ -305,28 +305,28 @@
     "category": "Exploration et planification",
     "name": "Repérage des passages secrets plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 45,
     "category": "Exploration et planification",
     "name": "Exploration des montagnes plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 46,
     "category": "Exploration et planification",
     "name": "Exploration des océans plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 47,
     "category": "Exploration et planification",
     "name": "Navigation en bateau moins précise",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 48,
@@ -340,7 +340,7 @@
     "category": "Exploration et planification",
     "name": "Repérage des portails plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 50,
@@ -354,21 +354,21 @@
     "category": "Exploration et planification",
     "name": "Gestion des provisions plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 52,
     "category": "Exploration et planification",
     "name": "Planification des trajets plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 53,
     "category": "Exploration et planification",
     "name": "Repérage des abris plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 54,
@@ -389,245 +389,245 @@
     "category": "Exploration et planification",
     "name": "Traversée des forêts plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 57,
     "category": "Exploration et planification",
     "name": "Exploration des déserts plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 58,
     "category": "Exploration et planification",
     "name": "Repérage des villages plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 59,
     "category": "Exploration et planification",
     "name": "Planification des constructions plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 60,
     "category": "Exploration et planification",
     "name": "Organisation des expéditions plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 61,
     "category": "Inventaire et fabrication",
     "name": "Ouverture d'inventaire ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 62,
     "category": "Inventaire et fabrication",
     "name": "Fabrication moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 63,
     "category": "Inventaire et fabrication",
     "name": "Four moins efficace",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 64,
     "category": "Inventaire et fabrication",
     "name": "Cuisson plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 65,
     "category": "Inventaire et fabrication",
     "name": "Fusion plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 66,
     "category": "Inventaire et fabrication",
     "name": "Tri manuel nécessaire",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 67,
     "category": "Inventaire et fabrication",
     "name": "Empilements moins pratiques",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 68,
     "category": "Inventaire et fabrication",
     "name": "Équipement changé plus lentement",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 69,
     "category": "Inventaire et fabrication",
     "name": "Objets de la barre rapide moins accessibles",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 70,
     "category": "Inventaire et fabrication",
     "name": "Réparation plus coûteuse",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 71,
     "category": "Inventaire et fabrication",
     "name": "Enchantement plus exigeant",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 72,
     "category": "Inventaire et fabrication",
     "name": "Fabrication en série limitée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 73,
     "category": "Inventaire et fabrication",
     "name": "Rangement des coffres plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 74,
     "category": "Inventaire et fabrication",
     "name": "Échange avec villageois ralenti",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 75,
     "category": "Inventaire et fabrication",
     "name": "Utilisation des établis moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 76,
     "category": "Inventaire et fabrication",
     "name": "Utilisation du fourneau ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 77,
     "category": "Inventaire et fabrication",
     "name": "Utilisation du haut-fourneau ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 78,
     "category": "Inventaire et fabrication",
     "name": "Utilisation du fumoir ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 79,
     "category": "Inventaire et fabrication",
     "name": "Fabrication d'outils moins efficace",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 80,
     "category": "Inventaire et fabrication",
     "name": "Fabrication d'armures plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 81,
     "category": "Inventaire et fabrication",
     "name": "Fabrication d'équipements plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 82,
     "category": "Inventaire et fabrication",
     "name": "Gestion des objets plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 83,
     "category": "Inventaire et fabrication",
     "name": "Changement de main secondaire ralenti",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 84,
     "category": "Inventaire et fabrication",
     "name": "Consommation d'objets plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 85,
     "category": "Inventaire et fabrication",
     "name": "Pose d'objets depuis l'inventaire ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 86,
     "category": "Inventaire et fabrication",
     "name": "Accès aux coffres pénalisé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 87,
     "category": "Inventaire et fabrication",
     "name": "Accès aux tonneaux pénalisé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 88,
     "category": "Inventaire et fabrication",
     "name": "Gestion des shulkers plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 89,
     "category": "Inventaire et fabrication",
     "name": "Fabrication de blocs moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 90,
     "category": "Inventaire et fabrication",
     "name": "Utilisation de l'enclume ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 91,
@@ -648,35 +648,35 @@
     "category": "Survie",
     "name": "Régénération naturelle réduite",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 94,
     "category": "Survie",
     "name": "Repos moins réparateur",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 95,
     "category": "Survie",
     "name": "Dégâts de chute légèrement augmentés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 96,
     "category": "Survie",
     "name": "Résistance au froid diminuée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 97,
     "category": "Survie",
     "name": "Résistance à la chaleur diminuée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 98,
@@ -690,7 +690,7 @@
     "category": "Survie",
     "name": "Récupération après nage ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 100,
@@ -704,35 +704,35 @@
     "category": "Survie",
     "name": "Nourriture moins rassasiante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 102,
     "category": "Survie",
     "name": "Effets des potions plus courts",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 103,
     "category": "Survie",
     "name": "Effets bénéfiques légèrement réduits",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 104,
     "category": "Survie",
     "name": "Poison plus gênant",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 105,
     "category": "Survie",
     "name": "Faiblesse plus fréquente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 106,
@@ -746,35 +746,35 @@
     "category": "Survie",
     "name": "Récupération après dégâts réduite",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 108,
     "category": "Survie",
     "name": "Repos en abri nécessaire",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 109,
     "category": "Survie",
     "name": "Récupération dans l'eau ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 110,
     "category": "Survie",
     "name": "Dégâts environnementaux augmentés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 111,
     "category": "Survie",
     "name": "Faim après récolte",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 112,
@@ -795,49 +795,49 @@
     "category": "Survie",
     "name": "Dégâts de feu légèrement augmentés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 115,
     "category": "Survie",
     "name": "Récupération après noyade plus longue",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 116,
     "category": "Survie",
     "name": "Résistance aux explosions réduite",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 117,
     "category": "Survie",
     "name": "Résistance aux projectiles réduite",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 118,
     "category": "Survie",
     "name": "Récupération après chute plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 119,
     "category": "Survie",
     "name": "Effets négatifs durent davantage",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 120,
     "category": "Survie",
     "name": "Régénération limitée hors abri",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 121,
@@ -851,7 +851,7 @@
     "category": "Environnement",
     "name": "Orages plus perturbants",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 123,
@@ -865,21 +865,21 @@
     "category": "Environnement",
     "name": "Grottes plus difficiles à explorer",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 125,
     "category": "Environnement",
     "name": "Visibilité dans le brouillard réduite",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 126,
     "category": "Environnement",
     "name": "Courants d'eau plus gênants",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 127,
@@ -900,119 +900,119 @@
     "category": "Environnement",
     "name": "Déplacements dans les forêts ralentis",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 130,
     "category": "Environnement",
     "name": "Déplacements dans les marais ralentis",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 131,
     "category": "Environnement",
     "name": "Déplacements dans le désert pénalisés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 132,
     "category": "Environnement",
     "name": "Déplacements dans la jungle pénalisés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 133,
     "category": "Environnement",
     "name": "Déplacements dans les badlands pénalisés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 134,
     "category": "Environnement",
     "name": "Déplacements dans les montagnes pénalisés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 135,
     "category": "Environnement",
     "name": "Exploration des océans ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 136,
     "category": "Environnement",
     "name": "Exploration des rivières ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 137,
     "category": "Environnement",
     "name": "Exploration des cavernes ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 138,
     "category": "Environnement",
     "name": "Exploration des ravins ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 139,
     "category": "Environnement",
     "name": "Exploration des villages ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 140,
     "category": "Environnement",
     "name": "Exploration des ruines ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 141,
     "category": "Environnement",
     "name": "Exploration des structures ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 142,
     "category": "Environnement",
     "name": "Récolte sous la pluie ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 143,
     "category": "Environnement",
     "name": "Récolte dans le noir pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 144,
     "category": "Environnement",
     "name": "Construction en hauteur plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 145,
     "category": "Environnement",
     "name": "Construction sous l'eau plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 146,
@@ -1033,651 +1033,651 @@
     "category": "Environnement",
     "name": "Voyage dans le Nether pénalisé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 149,
     "category": "Environnement",
     "name": "Voyage dans l'End pénalisé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 150,
     "category": "Environnement",
     "name": "Retour à la base plus exigeant",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 151,
     "category": "Récolte et minage",
     "name": "Minage plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 152,
     "category": "Récolte et minage",
     "name": "Abattage des arbres plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 153,
     "category": "Récolte et minage",
     "name": "Récolte des cultures plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 154,
     "category": "Récolte et minage",
     "name": "Pêche plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 155,
     "category": "Récolte et minage",
     "name": "Extraction du charbon ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 156,
     "category": "Récolte et minage",
     "name": "Extraction du fer ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 157,
     "category": "Récolte et minage",
     "name": "Extraction du cuivre ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 158,
     "category": "Récolte et minage",
     "name": "Extraction de l'or ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 159,
     "category": "Récolte et minage",
     "name": "Extraction du diamant ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 160,
     "category": "Récolte et minage",
     "name": "Extraction de l'émeraude ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 161,
     "category": "Récolte et minage",
     "name": "Extraction du redstone ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 162,
     "category": "Récolte et minage",
     "name": "Extraction du lapis ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 163,
     "category": "Récolte et minage",
     "name": "Extraction du quartz ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 164,
     "category": "Récolte et minage",
     "name": "Récolte de pierre plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 165,
     "category": "Récolte et minage",
     "name": "Récolte de sable plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 166,
     "category": "Récolte et minage",
     "name": "Récolte de terre plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 167,
     "category": "Récolte et minage",
     "name": "Récolte de gravier plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 168,
     "category": "Récolte et minage",
     "name": "Récolte de bois plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 169,
     "category": "Récolte et minage",
     "name": "Récolte de feuilles plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 170,
     "category": "Récolte et minage",
     "name": "Récolte de fleurs plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 171,
     "category": "Récolte et minage",
     "name": "Récolte de champignons plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 172,
     "category": "Récolte et minage",
     "name": "Récolte de canne à sucre plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 173,
     "category": "Récolte et minage",
     "name": "Récolte de bambou plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 174,
     "category": "Récolte et minage",
     "name": "Récolte de cactus plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 175,
     "category": "Récolte et minage",
     "name": "Récolte de baies plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 176,
     "category": "Récolte et minage",
     "name": "Récolte de miel plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 177,
     "category": "Récolte et minage",
     "name": "Récolte de laine plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 178,
     "category": "Récolte et minage",
     "name": "Récolte de cuir plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 179,
     "category": "Récolte et minage",
     "name": "Récolte de nourriture plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 180,
     "category": "Récolte et minage",
     "name": "Récolte sous terre pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 181,
     "category": "Construction",
     "name": "Pose de blocs plus lente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 182,
     "category": "Construction",
     "name": "Pose de blocs en hauteur plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 183,
     "category": "Construction",
     "name": "Pose de blocs en diagonale moins précise",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 184,
     "category": "Construction",
     "name": "Construction de ponts ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 185,
     "category": "Construction",
     "name": "Construction de piliers ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 186,
     "category": "Construction",
     "name": "Construction de murs ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 187,
     "category": "Construction",
     "name": "Construction de toits ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 188,
     "category": "Construction",
     "name": "Construction sous la pluie pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 189,
     "category": "Construction",
     "name": "Construction dans le noir pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 190,
     "category": "Construction",
     "name": "Construction au-dessus du vide plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 191,
     "category": "Construction",
     "name": "Placement de torches moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 192,
     "category": "Construction",
     "name": "Placement d'échelles moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 193,
     "category": "Construction",
     "name": "Placement de portes moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 194,
     "category": "Construction",
     "name": "Placement de trappes moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 195,
     "category": "Construction",
     "name": "Placement de redstone plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 196,
     "category": "Construction",
     "name": "Placement de rails plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 197,
     "category": "Construction",
     "name": "Placement de clôtures plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 198,
     "category": "Construction",
     "name": "Placement de vitres plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 199,
     "category": "Construction",
     "name": "Placement de dalles plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 200,
     "category": "Construction",
     "name": "Placement d'escaliers plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 201,
     "category": "Construction",
     "name": "Placement de coffres plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 202,
     "category": "Construction",
     "name": "Placement de fours plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 203,
     "category": "Construction",
     "name": "Placement de lits plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 204,
     "category": "Construction",
     "name": "Placement de blocs décoratifs ralenti",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 205,
     "category": "Construction",
     "name": "Retrait de blocs plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 206,
     "category": "Construction",
     "name": "Réorganisation de chantier plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 207,
     "category": "Construction",
     "name": "Construction en bateau pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 208,
     "category": "Construction",
     "name": "Construction sur glace pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 209,
     "category": "Construction",
     "name": "Construction en grotte pénalisée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 210,
     "category": "Construction",
     "name": "Construction de base plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 211,
     "category": "Créatures et interactions",
     "name": "Créatures plus difficiles à éviter",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 212,
     "category": "Créatures et interactions",
     "name": "Villageois plus lents à rejoindre",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 213,
     "category": "Créatures et interactions",
     "name": "Échanges plus lents",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 214,
     "category": "Créatures et interactions",
     "name": "Animaux plus difficiles à approcher",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 215,
     "category": "Créatures et interactions",
     "name": "Élevage plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 216,
     "category": "Créatures et interactions",
     "name": "Apprivoisement plus lent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 217,
     "category": "Créatures et interactions",
     "name": "Monture moins maniable",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 218,
     "category": "Créatures et interactions",
     "name": "Cheval moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 219,
     "category": "Créatures et interactions",
     "name": "Lama moins maniable",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 220,
     "category": "Créatures et interactions",
     "name": "Chameau moins rapide",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 221,
     "category": "Créatures et interactions",
     "name": "Interaction avec les animaux ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 222,
     "category": "Créatures et interactions",
     "name": "Interaction avec les villageois ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 223,
     "category": "Créatures et interactions",
     "name": "Ouverture des portes ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 224,
     "category": "Créatures et interactions",
     "name": "Activation des leviers ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 225,
     "category": "Créatures et interactions",
     "name": "Activation des boutons ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 226,
     "category": "Créatures et interactions",
     "name": "Activation des plaques ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 227,
     "category": "Créatures et interactions",
     "name": "Utilisation des cloches ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 228,
     "category": "Créatures et interactions",
     "name": "Utilisation des lits ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 229,
     "category": "Créatures et interactions",
     "name": "Utilisation des portails ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 230,
     "category": "Créatures et interactions",
     "name": "Utilisation des bateaux ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 231,
     "category": "Créatures et interactions",
     "name": "Utilisation des wagonnets ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 232,
     "category": "Créatures et interactions",
     "name": "Utilisation des élytres plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 233,
     "category": "Créatures et interactions",
     "name": "Vol plané moins stable",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 234,
     "category": "Créatures et interactions",
     "name": "Atterrissage plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 235,
     "category": "Créatures et interactions",
     "name": "Déplacements à dos de créature pénalisés",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 236,
     "category": "Créatures et interactions",
     "name": "Fuite devant les créatures ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 237,
     "category": "Créatures et interactions",
     "name": "Protection des animaux plus exigeante",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 238,
     "category": "Créatures et interactions",
     "name": "Défense du village plus difficile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 239,
     "category": "Créatures et interactions",
     "name": "Exploration avec animaux ralentie",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 240,
     "category": "Créatures et interactions",
     "name": "Interactions en foule pénalisées",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 241,
@@ -1894,209 +1894,209 @@
     "category": "Règles spéciales",
     "name": "Défi de déplacement sans sprint prolongé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 272,
     "category": "Règles spéciales",
     "name": "Défi de récolte sans rester immobile",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 273,
     "category": "Règles spéciales",
     "name": "Défi de déplacement sans précipitation",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 274,
     "category": "Règles spéciales",
     "name": "Défi de construction par petites étapes",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 275,
     "category": "Règles spéciales",
     "name": "Défi d'exploration avec pauses régulières",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 276,
     "category": "Règles spéciales",
     "name": "Défi de gestion de nourriture stricte",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 277,
     "category": "Règles spéciales",
     "name": "Défi de préparation avant la nuit",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 278,
     "category": "Règles spéciales",
     "name": "Défi de retour fréquent à l'abri",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 279,
     "category": "Règles spéciales",
     "name": "Défi de changement d'outil fréquent",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 280,
     "category": "Règles spéciales",
     "name": "Défi de variété des aliments",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 281,
     "category": "Règles spéciales",
     "name": "Défi de limitation des raccourcis",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 282,
     "category": "Règles spéciales",
     "name": "Défi de fabrication planifiée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 283,
     "category": "Règles spéciales",
     "name": "Défi de stockage organisé",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 284,
     "category": "Règles spéciales",
     "name": "Défi de récolte diversifiée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 285,
     "category": "Règles spéciales",
     "name": "Défi de construction symétrique",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 286,
     "category": "Règles spéciales",
     "name": "Défi de navigation prudente",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 287,
     "category": "Règles spéciales",
     "name": "Défi d'exploration méthodique",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 288,
     "category": "Règles spéciales",
     "name": "Défi de progression par étapes",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 289,
     "category": "Règles spéciales",
     "name": "Défi de ressources limitées",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 290,
     "category": "Règles spéciales",
     "name": "Défi de préparation des expéditions",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 291,
     "category": "Règles spéciales",
     "name": "Défi de lumière toujours planifiée",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 292,
     "category": "Règles spéciales",
     "name": "Défi de réparation régulière",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 293,
     "category": "Règles spéciales",
     "name": "Défi de protection de l'équipement",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 294,
     "category": "Règles spéciales",
     "name": "Défi de gestion des potions",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 295,
     "category": "Règles spéciales",
     "name": "Défi de planification des mines",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 296,
     "category": "Règles spéciales",
     "name": "Défi de gestion des outils",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 297,
     "category": "Règles spéciales",
     "name": "Défi de déplacements avec détour",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 298,
     "category": "Règles spéciales",
     "name": "Défi de construction sans précipitation",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 299,
     "category": "Règles spéciales",
     "name": "Défi de repos planifié",
     "active": true,
-    "implemented": true
+    "implemented": false
   },
   {
     "id": 300,
     "category": "Règles spéciales",
     "name": "Défi de survie en équipe",
     "active": true,
-    "implemented": true
+    "implemented": false
   }
 ]
