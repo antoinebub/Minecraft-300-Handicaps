@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public final class HandicapCatalog {
-    public record Entry(int id, String category, String name) {}
+    public record Entry(int id, String category, String name, boolean implemented) {}
     private static final List<Entry> ENTRIES = loadEntries();
 
     private HandicapCatalog() {}
@@ -33,7 +33,8 @@ public final class HandicapCatalog {
                 result.add(new Entry(
                     item.get("id").getAsInt(),
                     item.get("category").getAsString(),
-                    item.get("name").getAsString()
+                    item.get("name").getAsString(),
+                    item.has("implemented") && item.get("implemented").getAsBoolean()
                 ));
             }
         } catch (Exception exception) {
