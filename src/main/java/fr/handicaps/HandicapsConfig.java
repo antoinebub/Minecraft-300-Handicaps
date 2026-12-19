@@ -72,8 +72,8 @@ public final class HandicapsConfig {
         long mapped = HandicapCatalog.all().stream().filter(HandicapCatalog.Entry::implemented).count();
         return "§6[300 Handicaps] §fDéfi : " + (enabled ? "§aactivé" : "§7désactivé")
             + " §f| Cochés : " + activeIds.size() + "/300"
-            + " §f| Entrées reliées à 9 règles génériques : " + mapped + "/300"
-            + " §f| Comportements uniques : en cours"
+            + " §f| Handicaps avec code dédié : " + mapped + "/300"
+            + " §f| Règles serveur dédiées : 43/270"
             + " §f| Effets visuels reliés : 30/30 (superpositions légères)"
             + " §7| Configuration : config/handicaps300.json";
     }
