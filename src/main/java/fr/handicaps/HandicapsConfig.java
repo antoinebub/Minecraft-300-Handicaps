@@ -74,7 +74,7 @@ public final class HandicapsConfig {
             + " §f| Cochés : " + activeIds.size() + "/300"
             + " §f| Entrées reliées à 9 règles génériques : " + mapped + "/300"
             + " §f| Comportements uniques : en cours"
-            + " §f| Effets visuels : 0/30"
+            + " §f| Effets visuels reliés : 30/30 (superpositions légères)"
             + " §7| Configuration : config/handicaps300.json";
     }
 
