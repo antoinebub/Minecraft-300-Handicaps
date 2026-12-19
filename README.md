@@ -12,11 +12,11 @@ Mod Fabric pour **Minecraft Java 26.4.1**.
 
 ## État honnête de l'implémentation
 
-Les identifiants **1–240 et 271–300** sont raccordés au moteur serveur. Ils activent des pénalités regroupées en 9 familles : ralentissement pour les déplacements/exploration/environnement, fatigue minière pour inventaire/minage/construction, faim pour survie/règles spéciales et faiblesse pour les interactions. Les effets sont renouvelés périodiquement et restent configurables individuellement.
+**43 handicaps serveur** disposent maintenant d'une règle de jeu explicite : ralentissements conditionnels, sauts réduits, sprint intermittent, pénalités dans l'eau, la neige, le sable, le gravier, la boue, sur la glace et les escaliers, règles liées à la nuit, à la pluie, au Nether et à l'End, ainsi que plusieurs coûts d'endurance et de faim. Les règles sont vérifiées individuellement et restent configurables par identifiant.
 
-Les **30 handicaps visuels (241–270)** sont maintenant raccordés à un rendu côté client : voiles de couleur discrets, pulsations légères, vignettage périphérique et bandes chromatiques. Les effets restent volontairement faibles pour ne pas masquer le centre de l'écran.
+Les **30 handicaps visuels (241–270)** sont raccordés à un rendu côté client : voiles de couleur discrets, pulsations légères, vignettage périphérique et bandes chromatiques. Les effets restent volontairement faibles pour ne pas masquer le centre de l'écran.
 
-Important : les 270 entrées serveur ne possèdent pas encore chacune un comportement unique ; plusieurs partagent une règle de famille. Les effets visuels sont des approximations par superposition, pas un vrai flou optique ni un post-traitement de shader. Les comportements contextuels détaillés (bateau, inventaire, four, biomes, etc.) restent à affiner pour correspondre précisément à chaque intitulé.
+**État réel : 73/300 entrées ont un code associé (43 serveur + 30 visuels).** Les 227 autres entrées sont encore à programmer. Les effets visuels sont des approximations par superposition, pas un vrai flou optique ni un post-traitement de shader. Certaines entrées visuelles partagent une même technique de rendu.
 
 Le défi doit rester jouable : pas de commandes inversées, d'écran retourné, de perte définitive d'objets ni de blocage permanent des actions essentielles.
 
