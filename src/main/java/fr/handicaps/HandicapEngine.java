@@ -44,7 +44,7 @@ public final class HandicapEngine {
 
     private static void effect(ServerPlayer player, net.minecraft.core.Holder<net.minecraft.world.effect.MobEffect> type,
                                int amplifier) {
-        player.addEffect(new MobEffectInstance(type, 45, amplifier, true, false, false));
+        player.addEffect(new MobEffectInstance(type, 45, amplifier, true, false));
     }
 
     // 1–30 : déplacement, avec un ralentissement léger et constant.
