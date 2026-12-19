@@ -71,21 +71,7 @@ public final class HandicapsMod implements ModInitializer {
             )
         );
 
-        ServerTickEvents.END_SERVER_TICK.register(server -> {
-            tickCounter++;
-            if (tickCounter % 20L != 0L || !HandicapsConfig.isEnabled()) return;
-            for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-                if (HandicapsConfig.isHandicapActive(1)) {
-                    player.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 40, 0, true, false));
-                }
-                if (HandicapsConfig.isHandicapActive(91)) {
-                    player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 40, 0, true, false));
-                }
-                if (HandicapsConfig.isHandicapActive(93)) {
-                    player.addEffect(new MobEffectInstance(MobEffects.MINING_FATIGUE, 40, 0, true, false));
-                }
-            }
-        });
+        ServerTickEvents.END_SERVER_TICK.register(HandicapEngine::tick);
     }
 
     private static int showPage(net.minecraft.commands.CommandSourceStack source, int page) {
