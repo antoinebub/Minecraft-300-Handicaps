@@ -37,9 +37,12 @@ public final class HandicapsClient implements ClientModInitializer {
         tint(graphics, 268, width, height, 0x0C6A4B8A);
         tint(graphics, 270, width, height, 0x0C6B9AA8);
 
+        tint(graphics, 249, width, height, 0x087A9AAA);
+
         // Pulsations et variations de luminosité très modérées.
         pulse(graphics, 241, width, height, time, 0x10000000, 0.7);
         pulse(graphics, 247, width, height, time, 0x0CFFFFFF, 0.5);
+        pulse(graphics, 248, width, height, time, 0x0A9AB0C0, 1.1);
         pulse(graphics, 251, width, height, time, 0x0C526A8A, 0.8);
         pulse(graphics, 258, width, height, time, 0x0AFFFFFF, 0.35);
         pulse(graphics, 259, width, height, time, 0x0A17202A, 0.35);
