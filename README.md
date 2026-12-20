@@ -8,7 +8,7 @@ Mod Fabric pour **Minecraft Java 26.4.1**.
 - `/handicaps` et `/handicaps <page>` : 15 entrées par page.
 - `/handicaps status`, `on`, `off`, `enable <id>`, `disable <id>`, `reset` et `reload`.
 - Configuration persistante dans `config/handicaps300.json`.
-- Moteur serveur appelé à chaque seconde, avec règles par familles d'identifiants.
+- Moteur serveur appelé à chaque tick (20 fois par seconde en conditions normales), avec règles par familles d'identifiants.
 
 ## État honnête de l'implémentation
 
@@ -16,7 +16,7 @@ Mod Fabric pour **Minecraft Java 26.4.1**.
 
 Les **30 handicaps visuels (241–270)** sont raccordés à un rendu côté client : voiles de couleur discrets, pulsations légères, vignettage périphérique et bandes chromatiques. Les effets restent volontairement faibles pour ne pas masquer le centre de l'écran.
 
-**État réel : 116/300 entrées ont un code associé (86 serveur + 30 visuels).** Les 195 autres entrées sont encore à programmer. Les effets visuels sont des approximations par superposition, pas un vrai flou optique ni un post-traitement de shader. Certaines entrées visuelles partagent une même technique de rendu.
+**État réel : 116/300 entrées ont un code associé (86 serveur + 30 visuels).** Les 184 autres entrées sont encore à programmer. Les effets visuels sont des approximations par superposition, pas un vrai flou optique ni un post-traitement de shader. Certaines entrées visuelles partagent une même technique de rendu.
 
 Le défi doit rester jouable : pas de commandes inversées, d'écran retourné, de perte définitive d'objets ni de blocage permanent des actions essentielles.
 
