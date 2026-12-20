@@ -191,6 +191,66 @@ public final class HandicapEngine {
             effect(p, MobEffects.MINING_FATIGUE, 45, 0);
         if (on(180) && underground && ticks % 60L == 0L)
             p.getFoodData().addExhaustion(0.10F);
+
+        // Exploration : les milieux ouverts, aquatiques et souterrains demandent davantage d'effort.
+        if (on(32) && !p.level().canSeeSky(feet) && ticks % 100L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(35) && p.getY() < 64.0 && p.level().canSeeSky(feet)
+                && ticks % 40L == 0L) horizontal(p, 0.94);
+        if (on(36) && inWater && p.onGround() == false && ticks % 20L == 0L)
+            horizontal(p, 0.93);
+        if (on(37) && (p.level().getBlockState(feet.below()).is(Blocks.MUD)
+                || p.level().getBlockState(feet.below()).is(Blocks.CLAY)))
+            horizontal(p, 0.93);
+        if (on(38) && underground && ticks % 60L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 35, 0);
+        if (on(39) && underground && p.level().getBrightness(LightLayer.BLOCK, feet) <= 5
+                && ticks % 50L == 0L) effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(40) && dark && ticks % 35L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 30, 0);
+        if (on(41) && p.getFoodData().getFoodLevel() <= 12 && ticks % 100L == 0L)
+            p.getFoodData().addExhaustion(0.12F);
+        if (on(45) && p.getY() > 128.0 && ticks % 40L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(46) && inWater && p.getY() < 48.0 && ticks % 20L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(51) && p.getFoodData().getFoodLevel() <= 16 && ticks % 80L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+        if (on(52) && !p.level().canSeeSky(feet) && ticks % 180L < 20L)
+            horizontal(p, 0.96);
+        if (on(53) && !p.level().canSeeSky(feet) && ticks % 120L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(56) && p.level().getBlockState(feet.above()).is(BlockTags.LEAVES)
+                && ticks % 30L == 0L) horizontal(p, 0.92);
+        if (on(57) && p.level().getBlockState(feet.below()).is(Blocks.SAND)
+                && ticks % 30L == 0L) p.getFoodData().addExhaustion(0.07F);
+        if (on(60) && occupied >= 24 && ticks % 60L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(93) && p.getHealth() < p.getMaxHealth() && ticks % 100L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(99) && !inWater && p.getY() < 64.0 && ticks % 100L == 0L)
+            effect(p, MobEffects.SLOWNESS, 30, 0);
+        if (on(109) && inWater && ticks % 30L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(120) && p.getHealth() < p.getMaxHealth()
+                && p.level().canSeeSky(feet) && ticks % 100L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(124) && underground && ticks % 30L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(126) && inWater && ticks % 25L == 0L)
+            horizontal(p, 0.92);
+        if (on(132) && p.level().getBlockState(feet.above()).is(BlockTags.LEAVES)
+                && ticks % 25L == 0L) horizontal(p, 0.92);
+        if (on(133) && p.level().getBlockState(feet.below()).is(Blocks.RED_SAND)
+                && ticks % 25L == 0L) horizontal(p, 0.92);
+        if (on(139) && p.level().canSeeSky(feet) && ticks % 240L < 20L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(141) && underground && ticks % 75L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(150) && p.getFoodData().getFoodLevel() < 14 && ticks % 90L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(209) && occupied >= 20 && ticks % 80L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
     }
 
 
@@ -266,5 +326,5 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.07F);
     }
 
-    public static int implementedServerRules() { return 89; }
+    public static int implementedServerRules() { return 116; }
 }
