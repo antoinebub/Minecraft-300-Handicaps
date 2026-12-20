@@ -326,5 +326,5 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.07F);
     }
 
-    public static int implementedServerRules() { return 116; }
+    public static int implementedServerRules() { return 98; }
 }
