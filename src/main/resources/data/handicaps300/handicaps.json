@@ -900,21 +900,21 @@
     "category": "Environnement",
     "name": "Déplacements dans les forêts ralentis",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 130,
     "category": "Environnement",
     "name": "Déplacements dans les marais ralentis",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 131,
     "category": "Environnement",
     "name": "Déplacements dans le désert pénalisés",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 132,
@@ -935,35 +935,35 @@
     "category": "Environnement",
     "name": "Déplacements dans les montagnes pénalisés",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 135,
     "category": "Environnement",
     "name": "Exploration des océans ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 136,
     "category": "Environnement",
     "name": "Exploration des rivières ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 137,
     "category": "Environnement",
     "name": "Exploration des cavernes ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 138,
     "category": "Environnement",
     "name": "Exploration des ravins ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 139,
@@ -991,14 +991,14 @@
     "category": "Environnement",
     "name": "Récolte sous la pluie ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 143,
     "category": "Environnement",
     "name": "Récolte dans le noir pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 144,
@@ -1033,14 +1033,14 @@
     "category": "Environnement",
     "name": "Voyage dans le Nether pénalisé",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 149,
     "category": "Environnement",
     "name": "Voyage dans l'End pénalisé",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 150,
@@ -1054,7 +1054,7 @@
     "category": "Récolte et minage",
     "name": "Minage plus lent",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 152,
@@ -1257,7 +1257,7 @@
     "category": "Récolte et minage",
     "name": "Récolte sous terre pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 181,
