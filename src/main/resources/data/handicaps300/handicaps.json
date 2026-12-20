@@ -221,7 +221,7 @@
     "category": "Exploration et planification",
     "name": "Repérage des points de retour plus difficile",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 33,
@@ -242,49 +242,49 @@
     "category": "Exploration et planification",
     "name": "Déplacements dans les ravins ralentis",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 36,
     "category": "Exploration et planification",
     "name": "Traversée des rivières plus lente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 37,
     "category": "Exploration et planification",
     "name": "Traversée des marais plus difficile",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 38,
     "category": "Exploration et planification",
     "name": "Exploration des ruines plus lente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 39,
     "category": "Exploration et planification",
     "name": "Exploration des temples plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 40,
     "category": "Exploration et planification",
     "name": "Repérage des ressources plus difficile",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 41,
     "category": "Exploration et planification",
     "name": "Préparation des expéditions plus longue",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 42,
@@ -312,14 +312,14 @@
     "category": "Exploration et planification",
     "name": "Exploration des montagnes plus lente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 46,
     "category": "Exploration et planification",
     "name": "Exploration des océans plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 47,
@@ -354,21 +354,21 @@
     "category": "Exploration et planification",
     "name": "Gestion des provisions plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 52,
     "category": "Exploration et planification",
     "name": "Planification des trajets plus difficile",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 53,
     "category": "Exploration et planification",
     "name": "Repérage des abris plus lent",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 54,
@@ -389,14 +389,14 @@
     "category": "Exploration et planification",
     "name": "Traversée des forêts plus lente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 57,
     "category": "Exploration et planification",
     "name": "Exploration des déserts plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 58,
@@ -417,7 +417,7 @@
     "category": "Exploration et planification",
     "name": "Organisation des expéditions plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 61,
@@ -648,7 +648,7 @@
     "category": "Survie",
     "name": "Régénération naturelle réduite",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 94,
@@ -690,7 +690,7 @@
     "category": "Survie",
     "name": "Récupération après nage ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 100,
@@ -760,7 +760,7 @@
     "category": "Survie",
     "name": "Récupération dans l'eau ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 110,
@@ -837,7 +837,7 @@
     "category": "Survie",
     "name": "Régénération limitée hors abri",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 121,
@@ -865,7 +865,7 @@
     "category": "Environnement",
     "name": "Grottes plus difficiles à explorer",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 125,
@@ -879,7 +879,7 @@
     "category": "Environnement",
     "name": "Courants d'eau plus gênants",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 127,
@@ -921,14 +921,14 @@
     "category": "Environnement",
     "name": "Déplacements dans la jungle pénalisés",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 133,
     "category": "Environnement",
     "name": "Déplacements dans les badlands pénalisés",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 134,
@@ -970,7 +970,7 @@
     "category": "Environnement",
     "name": "Exploration des villages ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 140,
@@ -984,7 +984,7 @@
     "category": "Environnement",
     "name": "Exploration des structures ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 142,
@@ -1047,7 +1047,7 @@
     "category": "Environnement",
     "name": "Retour à la base plus exigeant",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 151,
@@ -1901,7 +1901,7 @@
     "category": "Règles spéciales",
     "name": "Défi de récolte sans rester immobile",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 273,
@@ -1915,7 +1915,7 @@
     "category": "Règles spéciales",
     "name": "Défi de construction par petites étapes",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 275,
@@ -1950,14 +1950,14 @@
     "category": "Règles spéciales",
     "name": "Défi de changement d'outil fréquent",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 280,
     "category": "Règles spéciales",
     "name": "Défi de variété des aliments",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 281,
@@ -1971,28 +1971,28 @@
     "category": "Règles spéciales",
     "name": "Défi de fabrication planifiée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 283,
     "category": "Règles spéciales",
     "name": "Défi de stockage organisé",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 284,
     "category": "Règles spéciales",
     "name": "Défi de récolte diversifiée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 285,
     "category": "Règles spéciales",
     "name": "Défi de construction symétrique",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 286,
@@ -2041,21 +2041,21 @@
     "category": "Règles spéciales",
     "name": "Défi de réparation régulière",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 293,
     "category": "Règles spéciales",
     "name": "Défi de protection de l'équipement",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 294,
     "category": "Règles spéciales",
     "name": "Défi de gestion des potions",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 295,
@@ -2083,7 +2083,7 @@
     "category": "Règles spéciales",
     "name": "Défi de construction sans précipitation",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 299,
@@ -2097,6 +2097,6 @@
     "category": "Règles spéciales",
     "name": "Défi de survie en équipe",
     "active": true,
-    "implemented": false
+    "implemented": true
   }
 ]
