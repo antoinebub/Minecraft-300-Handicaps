@@ -39,14 +39,14 @@
     "category": "Déplacements",
     "name": "Accélération progressive",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 7,
     "category": "Déplacements",
     "name": "Freinage moins efficace",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 8,
@@ -81,7 +81,7 @@
     "category": "Déplacements",
     "name": "Glissade limitée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 13,
