@@ -1894,7 +1894,7 @@
     "category": "Règles spéciales",
     "name": "Défi de déplacement sans sprint prolongé",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 272,
@@ -1908,7 +1908,7 @@
     "category": "Règles spéciales",
     "name": "Défi de déplacement sans précipitation",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 274,
@@ -1922,28 +1922,28 @@
     "category": "Règles spéciales",
     "name": "Défi d'exploration avec pauses régulières",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 276,
     "category": "Règles spéciales",
     "name": "Défi de gestion de nourriture stricte",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 277,
     "category": "Règles spéciales",
     "name": "Défi de préparation avant la nuit",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 278,
     "category": "Règles spéciales",
     "name": "Défi de retour fréquent à l'abri",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 279,
@@ -1999,42 +1999,42 @@
     "category": "Règles spéciales",
     "name": "Défi de navigation prudente",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 287,
     "category": "Règles spéciales",
     "name": "Défi d'exploration méthodique",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 288,
     "category": "Règles spéciales",
     "name": "Défi de progression par étapes",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 289,
     "category": "Règles spéciales",
     "name": "Défi de ressources limitées",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 290,
     "category": "Règles spéciales",
     "name": "Défi de préparation des expéditions",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 291,
     "category": "Règles spéciales",
     "name": "Défi de lumière toujours planifiée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 292,
@@ -2062,21 +2062,21 @@
     "category": "Règles spéciales",
     "name": "Défi de planification des mines",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 296,
     "category": "Règles spéciales",
     "name": "Défi de gestion des outils",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 297,
     "category": "Règles spéciales",
     "name": "Défi de déplacements avec détour",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 298,
@@ -2090,7 +2090,7 @@
     "category": "Règles spéciales",
     "name": "Défi de repos planifié",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 300,
