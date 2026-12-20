@@ -8,6 +8,7 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.StairBlock;
 
 /** Règles serveur individualisées pour les handicaps actuellement pris en charge. */
@@ -23,6 +24,7 @@ public final class HandicapEngine {
             exploration(player);
             survival(player);
             context(player);
+            environment(player);
         }
     }
 
@@ -128,5 +130,43 @@ public final class HandicapEngine {
                 && p.getVehicle().getType().toString().contains("minecart")) horizontal(p, 0.97);
     }
 
-    public static int implementedServerRules() { return 43; }
+
+    /** Pénalités contextuelles supplémentaires liées aux biomes et aux conditions locales. */
+    private static void environment(ServerPlayer p) {
+        BlockPos feet = p.blockPosition();
+        boolean inWater = p.isInWater();
+        boolean underground = p.getY() < 40.0;
+        boolean dark = p.level().getBrightness(LightLayer.BLOCK, feet) <= 3;
+
+        if (on(129) && p.level().getBlockState(feet.above()).is(BlockTags.LEAVES)
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(130) && (p.level().getBlockState(feet.below()).is(Blocks.MUD)
+                || p.level().getBlockState(feet.below()).is(Blocks.MANGROVE_ROOTS)))
+            horizontal(p, 0.92);
+        if (on(131) && p.level().getBlockState(feet.below()).is(Blocks.SAND)
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(134) && (p.level().getBlockState(feet.below()).is(Blocks.SNOW_BLOCK)
+                || p.level().getBlockState(feet.below()).is(Blocks.POWDER_SNOW)))
+            horizontal(p, 0.93);
+        if (on(135) && inWater && p.getY() < 50.0) horizontal(p, 0.94);
+        if (on(136) && inWater && ticks % 20L == 0L) horizontal(p, 0.95);
+        if (on(137) && underground && ticks % 40L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(138) && p.getY() < 24.0 && ticks % 40L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 45, 0);
+        if (on(142) && p.level().isRainingAt(feet) && ticks % 30L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 35, 0);
+        if (on(143) && dark && ticks % 40L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(148) && p.level().dimension() == net.minecraft.world.level.Level.NETHER
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(149) && p.level().dimension() == net.minecraft.world.level.Level.END
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(151) && ticks % 40L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 45, 0);
+        if (on(180) && underground && ticks % 60L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+    }
+
+    public static int implementedServerRules() { return 59; }
 }
