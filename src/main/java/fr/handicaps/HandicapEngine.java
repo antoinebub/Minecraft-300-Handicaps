@@ -26,6 +26,7 @@ public final class HandicapEngine {
             context(player);
             environment(player);
             specialRules(player);
+            inventoryAndBuilding(player);
         }
     }
 
@@ -203,5 +204,44 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.10F);
     }
 
-    public static int implementedServerRules() { return 75; }
+    /** Pénalités d'inventaire et de construction, sans bloquer les interactions essentielles. */
+    private static void inventoryAndBuilding(ServerPlayer p) {
+        int occupied = 0;
+        for (int i = 0; i < p.getInventory().getContainerSize(); i++) {
+            if (!p.getInventory().getItem(i).isEmpty()) occupied++;
+        }
+
+        // Les menus restent utilisables ; leur gestion devient simplement plus coûteuse.
+        boolean menuOpen = p.containerMenu != p.inventoryMenu;
+        if (menuOpen && on(61) && ticks % 40L == 0L)
+            p.getFoodData().addExhaustion(0.06F);
+        if (menuOpen && on(62) && ticks % 30L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (menuOpen && on(73) && ticks % 35L == 0L)
+            p.getFoodData().addExhaustion(0.07F);
+        if (menuOpen && on(75) && ticks % 30L == 0L)
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+
+        // Le poids de l'inventaire est simulé par une pénalité de déplacement graduelle.
+        if (occupied >= 18 && on(67)) horizontal(p, 0.96);
+        if (occupied >= 27 && on(82)) horizontal(p, 0.92);
+
+        BlockPos feet = p.blockPosition();
+        boolean dark = p.level().getBrightness(LightLayer.BLOCK, feet) <= 3;
+        if (on(188) && p.level().isRainingAt(feet) && ticks % 30L == 0L)
+            p.getFoodData().addExhaustion(0.07F);
+        if (on(189) && dark && ticks % 30L == 0L)
+            p.getFoodData().addExhaustion(0.07F);
+        if (on(207) && p.isPassenger() && p.getVehicle() != null
+                && p.getVehicle().getType().toString().contains("boat")
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(208) && (p.level().getBlockState(feet.below()).is(Blocks.ICE)
+                || p.level().getBlockState(feet.below()).is(Blocks.PACKED_ICE)
+                || p.level().getBlockState(feet.below()).is(Blocks.BLUE_ICE))
+                && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(209) && p.getY() < 40.0 && ticks % 40L == 0L)
+            p.getFoodData().addExhaustion(0.07F);
+    }
+
+    public static int implementedServerRules() { return 86; }
 }
