@@ -224,8 +224,6 @@ public final class HandicapEngine {
                 && ticks % 30L == 0L) horizontal(p, 0.92);
         if (on(57) && p.level().getBlockState(feet.below()).is(Blocks.SAND)
                 && ticks % 30L == 0L) p.getFoodData().addExhaustion(0.07F);
-        if (on(60) && occupied >= 24 && ticks % 60L == 0L)
-            p.getFoodData().addExhaustion(0.08F);
         if (on(93) && p.getHealth() < p.getMaxHealth() && ticks % 100L == 0L)
             effect(p, MobEffects.SLOWNESS, 25, 0);
         if (on(99) && !inWater && p.getY() < 64.0 && ticks % 100L == 0L)
@@ -249,8 +247,6 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.08F);
         if (on(150) && p.getFoodData().getFoodLevel() < 14 && ticks % 90L == 0L)
             effect(p, MobEffects.SLOWNESS, 25, 0);
-        if (on(209) && occupied >= 20 && ticks % 80L == 0L)
-            p.getFoodData().addExhaustion(0.08F);
     }
 
 
@@ -308,6 +304,10 @@ public final class HandicapEngine {
         // Le poids de l'inventaire est simulé par une pénalité de déplacement graduelle.
         if (occupied >= 18 && on(67)) horizontal(p, 0.96);
         if (occupied >= 27 && on(82)) horizontal(p, 0.92);
+        if (on(60) && occupied >= 24 && ticks % 60L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
+        if (on(209) && occupied >= 20 && ticks % 80L == 0L)
+            p.getFoodData().addExhaustion(0.08F);
 
         BlockPos feet = p.blockPosition();
         boolean dark = p.level().getBrightness(LightLayer.BLOCK, feet) <= 3;
