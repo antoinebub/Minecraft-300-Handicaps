@@ -73,7 +73,7 @@ public final class HandicapsConfig {
         return "§6[300 Handicaps] §fDéfi : " + (enabled ? "§aactivé" : "§7désactivé")
             + " §f| Cochés : " + activeIds.size() + "/300"
             + " §f| Handicaps avec code dédié : " + mapped + "/300"
-            + " §f| Règles serveur dédiées : 75/270"
+            + " §f| Règles serveur dédiées : 86/270"
             + " §f| Effets visuels reliés : 30/30 (superpositions légères)"
             + " §7| Configuration : config/handicaps300.json";
     }
