@@ -424,14 +424,14 @@
     "category": "Inventaire et fabrication",
     "name": "Ouverture d'inventaire ralentie",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 62,
     "category": "Inventaire et fabrication",
     "name": "Fabrication moins rapide",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 63,
@@ -466,7 +466,7 @@
     "category": "Inventaire et fabrication",
     "name": "Empilements moins pratiques",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 68,
@@ -508,7 +508,7 @@
     "category": "Inventaire et fabrication",
     "name": "Rangement des coffres plus lent",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 74,
@@ -522,7 +522,7 @@
     "category": "Inventaire et fabrication",
     "name": "Utilisation des établis moins rapide",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 76,
@@ -571,7 +571,7 @@
     "category": "Inventaire et fabrication",
     "name": "Gestion des objets plus exigeante",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 83,
@@ -1313,14 +1313,14 @@
     "category": "Construction",
     "name": "Construction sous la pluie pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 189,
     "category": "Construction",
     "name": "Construction dans le noir pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 190,
@@ -1446,21 +1446,21 @@
     "category": "Construction",
     "name": "Construction en bateau pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 208,
     "category": "Construction",
     "name": "Construction sur glace pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 209,
     "category": "Construction",
     "name": "Construction en grotte pénalisée",
     "active": true,
-    "implemented": false
+    "implemented": true
   },
   {
     "id": 210,
