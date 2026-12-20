@@ -10,10 +10,14 @@ import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.StairBlock;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
 
 /** Règles serveur individualisées pour les handicaps actuellement pris en charge. */
 public final class HandicapEngine {
     private static long ticks;
+    private static final Map<UUID, Double> PREVIOUS_HORIZONTAL_SPEED = new HashMap<>();
     private HandicapEngine() {}
 
     public static void tick(MinecraftServer server) {
@@ -83,6 +87,25 @@ public final class HandicapEngine {
             p.setDeltaMovement(v.x * 0.88, v.y, v.z * 0.88);
         if (on(30) && p.isSprinting() && ticks % 20L == 0L)
             p.getFoodData().addExhaustion(0.12F);
+        if (on(12) && (onBlock(p, Blocks.ICE) || onBlock(p, Blocks.PACKED_ICE)
+                || onBlock(p, Blocks.BLUE_ICE))) horizontal(p, 0.82);
+
+        double currentSpeed = Math.sqrt(p.getDeltaMovement().x * p.getDeltaMovement().x
+                + p.getDeltaMovement().z * p.getDeltaMovement().z);
+        double previousSpeed = PREVIOUS_HORIZONTAL_SPEED.getOrDefault(p.getUUID(), 0.0);
+        // Accélération moins franche : les hausses de vitesse sont légèrement amorties.
+        if (on(6) && p.onGround() && currentSpeed > previousSpeed + 0.002)
+            horizontal(p, 0.94);
+        // Freinage moins efficace : une petite part de l'inertie est conservée au sol.
+        if (on(7) && p.onGround() && !p.isSprinting() && currentSpeed > 0.015) {
+            Vec3 drift = p.getDeltaMovement();
+            double speed = Math.min(0.22, currentSpeed * 1.012);
+            double scale = speed / currentSpeed;
+            p.setDeltaMovement(drift.x * scale, drift.y, drift.z * scale);
+        }
+        Vec3 updated = p.getDeltaMovement();
+        PREVIOUS_HORIZONTAL_SPEED.put(p.getUUID(),
+                Math.sqrt(updated.x * updated.x + updated.z * updated.z));
     }
 
     private static void exploration(ServerPlayer p) {
@@ -243,5 +266,5 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.07F);
     }
 
-    public static int implementedServerRules() { return 86; }
+    public static int implementedServerRules() { return 89; }
 }
