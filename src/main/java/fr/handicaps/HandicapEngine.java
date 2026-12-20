@@ -25,6 +25,7 @@ public final class HandicapEngine {
             survival(player);
             context(player);
             environment(player);
+            specialRules(player);
         }
     }
 
@@ -168,5 +169,39 @@ public final class HandicapEngine {
             p.getFoodData().addExhaustion(0.10F);
     }
 
-    public static int implementedServerRules() { return 59; }
+
+    /** Défis spéciaux de rythme, de préparation et de prudence. */
+    private static void specialRules(ServerPlayer p) {
+        boolean night = p.level().getBrightness(LightLayer.SKY, p.blockPosition()) <= 7;
+        boolean underground = p.getY() < 32.0;
+        if (on(271) && p.isSprinting()) p.setSprinting(false);
+        if (on(273) && p.isSprinting() && ticks % 40L == 0L) p.setSprinting(false);
+        if (on(275) && ticks % 240L < 18L && p.onGround())
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(276) && ticks % 50L == 0L) p.getFoodData().addExhaustion(0.10F);
+        if (on(277) && night && ticks % 80L == 0L)
+            effect(p, MobEffects.SLOWNESS, 30, 0);
+        if (on(278) && night && p.level().canSeeSky(p.blockPosition())
+                && ticks % 80L == 0L) p.getFoodData().addExhaustion(0.10F);
+        if (on(286) && p.isInWater() && ticks % 20L == 0L) horizontal(p, 0.94);
+        if (on(287) && ticks % 300L < 15L && p.onGround())
+            effect(p, MobEffects.SLOWNESS, 25, 0);
+        if (on(288) && ticks % 180L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 50, 0);
+        if (on(289) && ticks % 60L == 0L) p.getFoodData().addExhaustion(0.12F);
+        if (on(290) && p.isSprinting() && ticks % 40L == 0L)
+            p.getFoodData().addExhaustion(0.12F);
+        if (on(291) && p.level().getBrightness(LightLayer.BLOCK, p.blockPosition()) <= 3
+                && ticks % 50L == 0L) effect(p, MobEffects.SLOWNESS, 30, 0);
+        if (on(295) && underground && ticks % 90L == 0L)
+            effect(p, MobEffects.MINING_FATIGUE, 50, 0);
+        if (on(296) && p.isSprinting() && ticks % 30L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+        if (on(297) && p.onGround() && ticks % 200L < 10L)
+            horizontal(p, 0.90);
+        if (on(299) && night && ticks % 100L == 0L)
+            p.getFoodData().addExhaustion(0.10F);
+    }
+
+    public static int implementedServerRules() { return 75; }
 }
