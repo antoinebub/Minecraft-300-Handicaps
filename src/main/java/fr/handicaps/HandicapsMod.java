@@ -58,7 +58,7 @@ public final class HandicapsMod implements ModInitializer {
                         return 1;
                     })))
                 .then(Commands.literal("disable")
-                    .then(Commands.argument("id", IntegerArgumentType.integer(1, 300)).executes(context -> {
+                    .then(Commands.argument("id", IntegerArgumentType.integer()).executes(context -> {
                         int id = IntegerArgumentType.getInteger(context, "id");
                         if (id < 1 || id > 300) { context.getSource().sendFailure(Component.literal("L’identifiant doit être compris entre 1 et 300.")); return 0; }
                         HandicapsConfig.setHandicap(id, false);
